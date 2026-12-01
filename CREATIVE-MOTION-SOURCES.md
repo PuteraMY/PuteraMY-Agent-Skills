@@ -29,10 +29,14 @@ Complete recursive folder inventory and runtime discovery have not yet been test
 ## Remotion
 
 Official source: https://github.com/remotion-dev/skills
-Documentation: https://www.remotion.dev/docs/ai/skills
+Documentation: https://www.remotion.dev/docs/agents/skills
 
 Install the complete original distribution in a Remotion project using `npx remotion skills add`, or use `npx skills add remotion-dev/skills` in a supported agent environment. Do not copy only the router: it references nested REFERENCE.md files. No Remotion skill has been vendored here because redistribution terms and the full file tree were not verified. Review upstream terms before use. Runtime installation is unverified.
 
 ## Exclusions
 
 No verified first-party Three.js or Blender Agent Skills package was established in this review. Their official documentation is not an Agent Skill. No assistant-authored pseudo-skill is added.
+
+## Remotion follow-up — 2026-12-02
+
+The official installation documentation also supports `gh skill install remotion-dev/skills`. Redistribution remains unverified; see upstream licensing questions https://github.com/remotion-dev/skills/issues/28 and https://github.com/remotion-dev/skills/issues/31. Prefer direct upstream installation, not republishing files. The current execution container has Node.js and npm, but `git ls-remote https://github.com/remotion-dev/skills.git HEAD` failed with `Could not resolve host: github.com`. No runtime installation succeeded. The current ChatGPT plugin lookup did not return a matching Remotion plugin. No video V2 has been rendered in this follow-up.
