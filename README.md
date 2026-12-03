@@ -14,7 +14,7 @@ This repository is being migrated from assistant-authored guides to **original u
 
 1. **No assistant-authored third-party skills.** Retain vendor originals and all required files, with upstream URLs and licenses.
 2. Treat a copied `SKILL.md` as an **entrypoint only** until its complete vendor package, dependencies and runtime are verified.
-3. Existing custom guides are **legacy/unverified**, not official vendor integrations; do not use them as proof of a working tool.
+3. Existing custom guides are **legacy/unverified**, not official vendor integrations. Eight non-skill guides are preserved in the [legacy archive](docs/legacy-guides/README.md); other legacy guides still require review.
 4. Never claim all skills are installed or functional without environment-specific tests.
 5. Preserve existing projects; do not deploy production or remove files destructively without approval.
 

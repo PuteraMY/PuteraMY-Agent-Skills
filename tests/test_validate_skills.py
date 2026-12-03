@@ -42,6 +42,17 @@ class ValidatorTests(unittest.TestCase):
         self.assertFalse(result["codex_installed"])
         self.assertFalse(result["work_installed"])
 
+    def test_archived_guide_is_not_a_discoverable_skill(self):
+        (self.skill / "SKILL.md").write_text(
+            "---\nname: example\ndescription: Test\n---\n", encoding="utf-8"
+        )
+        archive = self.root / "docs" / "legacy-guides"
+        archive.mkdir(parents=True)
+        (archive / "retired.md").write_text("# Local guide, not a skill", encoding="utf-8")
+        proc, result = self.run_validator()
+        self.assertEqual(proc.returncode, 0)
+        self.assertEqual([entry["directory"] for entry in result["skills"]], ["example"])
+
     def test_invalid_frontmatter_fails(self):
         (self.skill / "SKILL.md").write_text("not a skill", encoding="utf-8")
         proc, result = self.run_validator()

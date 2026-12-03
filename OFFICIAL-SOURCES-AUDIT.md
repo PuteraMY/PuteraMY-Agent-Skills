@@ -24,6 +24,19 @@ This is an audit record, not an agent skill, plugin manifest, or substitute for 
 
 Do not treat these as upstream skills until compared against original vendor content: design-system, taste-skill, ux-ui-agent-skills, superdesign-skill, ui-craft, design-to-code-fidelity, fullstack-development, database-architecture, supabase-agent-plugin, auth-authorization-hardening, gsap-scroll-storytelling, gsap-official-patterns, threejs-3d-experience, smooth-scroll, animation-performance-qa, remotion-video-production, lottie-rive-animation, 3d-asset-optimization, browser-qa, automated-testing, visual-regression-testing, deployment-qa, playwright-testing, security-audit, strix-security-audit, react-performance, performance-optimization, core-web-vitals-seo, cicd-quality-gates, context7-documentation. This list comes from documented references and is **not** a complete recursive Git tree audit.
 
+### 3 December 2026 — Eight non-skill guides archived
+
+A fresh checkout at `5ce6352a50b2160df4d836c3c1e12097bd9c75f1` had
+96 tracked paths and 51 skill directories. The structural validator failed on
+eight entries that identify themselves as locally authored notes, not upstream
+skills. They are now preserved byte-for-byte in the [legacy archive](docs/legacy-guides/README.md),
+outside `.agents/skills/`. The original paths above remain in this audit
+as historical evidence. Other custom guides still require review; passing
+structural validation is not evidence of upstream provenance or installation.
+
+See [creative and motion sources](CREATIVE-MOTION-SOURCES.md) for the
+pinned GreenSock comparison and the current limits of the Remotion check.
+
 ## Official integration model
 
 - **ChatGPT Work:** Install vendor plugins from the ChatGPT Plugin Directory, and authorize any required apps. Files in this GitHub repository do not install a ChatGPT plugin.
