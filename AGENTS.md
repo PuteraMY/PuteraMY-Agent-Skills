@@ -16,7 +16,11 @@ ATLAS AI is the immediate contest priority, **not** the scope or endpoint of thi
 
 ## Current repository status
 
-Some files under `.agents/skills/` are verified **upstream SKILL.md entrypoint copies**, but their support files and functional installation have **not** all been verified. Other files are legacy assistant-authored integration guides and **must not be represented as official vendor skills**. See the audit for a non-exhaustive classification. Do not use unverified guides as proof of capability.
+Only verified original publisher folders may be placed under `.agents/skills/`.
+Each active skill must match its pinned upstream tree and retain license
+notices in `skills.lock.json`. Run `python3 scripts/verify_official.py` and,
+for new pins, repeat the independent comparison using `--upstream-root`.
+Historical guides under `docs/legacy-guides/` are not skills.
 
 ## ChatGPT Work and Codex
 
@@ -28,4 +32,4 @@ Inspect existing project code, preserve functionality, minimize changes, verify 
 
 ## Migration completion rule
 
-Do not claim 100% complete until the complete repository tree has been inventoried, every retained skill has been verified against its full original upstream distribution and license, custom pseudo-skills have been resolved, and Work/Codex installations have been tested separately. Document blockers rather than inventing replacements.
+State what was tested: source provenance, repository checks, Codex discovery and Work installation are separate. Document blockers rather than inventing replacements.

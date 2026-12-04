@@ -17,3 +17,10 @@ The original content remains unchanged. Do not copy these notes back as
 
 For current provenance and unresolved dependencies, see the
 [official sources audit](../../OFFICIAL-SOURCES-AUDIT.md).
+
+The [inactive-skills](inactive-skills/) directory preserves the additional
+legacy guides, partial packages and duplicate entry. Their former entrypoints
+are named `entrypoint.md` so they cannot be discovered as active skills.
+See the current [publisher audit](../../OFFICIAL-SOURCES-AUDIT.md) for verified
+skills and publisher-managed installation paths. Historical source and license
+terms still apply to archived vendor material.
