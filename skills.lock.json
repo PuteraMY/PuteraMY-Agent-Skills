@@ -1,0 +1,405 @@
+{
+  "skills": {
+    "apple-design-skill": {
+      "files": {
+        "SKILL.md": {
+          "executable": false,
+          "sha256": "7fbacf928637e136da6d475358d0639667a3637ba772f03f8e815bb4c0b86946"
+        }
+      },
+      "legal": {
+        "licenses/emilkowalski--skills/LICENSE": {
+          "executable": false,
+          "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b"
+        }
+      },
+      "license": "MIT",
+      "path": "skills/apple-design",
+      "revision": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "url": "https://github.com/emilkowalski/skills"
+    },
+    "cloudflare-security-audit": {
+      "files": {
+        "AI-AND-LLM.md": {
+          "executable": false,
+          "sha256": "7335a95c43554eadefcf03ece639291bb0e038c398a179299e3887ffe06bd2ef"
+        },
+        "ATTACK-CLASSES.md": {
+          "executable": false,
+          "sha256": "3ee4f00c6e8c9dcf6dd02dd5ac2a4ceb322e2085f3e9fbe79cf0c6330bc7ef83"
+        },
+        "CLIENT-SIDE.md": {
+          "executable": false,
+          "sha256": "613f6b98f86083e045525c5b60154ffdab122bac35f1e05eb17488e6e453370c"
+        },
+        "CLOUD-AND-DEPLOYMENT.md": {
+          "executable": false,
+          "sha256": "3c80f3088be22345e07b057c056d6ed99fe2b0304f794398964f7ccd5a496ca3"
+        },
+        "DATA-ISOLATION-AND-LIFECYCLE.md": {
+          "executable": false,
+          "sha256": "307dcb3e24d292715c4a041190e7bb135646a37eb6187619ae01d000a634a4ad"
+        },
+        "DESKTOP-MOBILE-AND-LOCAL-IPC.md": {
+          "executable": false,
+          "sha256": "58eae8ee0ca6a46611c501ec5a3ab47fdff88dd7db0d8d74789bbf8bb19d8cb2"
+        },
+        "HUNTING.md": {
+          "executable": false,
+          "sha256": "71c121decea1322c47c718f6e110f1a892980bb4266bd7ac55ef043a213ade09"
+        },
+        "MEMORY-SAFETY-AND-BINARY.md": {
+          "executable": false,
+          "sha256": "7c8b0dccfb35315cca2455509674d49632b2fe37e1f3aac16c1a496a7e9924a7"
+        },
+        "PROTOCOLS-RPC-AND-MESSAGING.md": {
+          "executable": false,
+          "sha256": "8b73816fa5b3697c9c40977f0c836b40f01d6e81929ff2720fe83ce089e9a619"
+        },
+        "RECONNAISSANCE.md": {
+          "executable": false,
+          "sha256": "02ca887aca84de8ae137f1891bd2f0a54f28d3fa6da92a27f54734382b3381a2"
+        },
+        "RESOURCE-EXHAUSTION-AND-AVAILABILITY.md": {
+          "executable": false,
+          "sha256": "4326fab5c92a0b4c420a70196254040105cd794026562130b59bf1a6db3e4baa"
+        },
+        "SKILL.md": {
+          "executable": false,
+          "sha256": "5e3e96a1e438d8f35fef0a1e38f02d4f00e2bdf910401b7dfe00e6779c6dac85"
+        },
+        "SUPPLY-CHAIN-AND-RELEASE.md": {
+          "executable": false,
+          "sha256": "f372e919940e335468ba1ae09f99026c3986a345f7fe26f8068f132e199f52a5"
+        },
+        "VALIDATION-AND-REPORTING.md": {
+          "executable": false,
+          "sha256": "b892470cb89bb31f33403e050d4bdfbe2cdaef940ade1496fa65e32b2e129449"
+        },
+        "WEB-PROTOCOL-AND-AUTH.md": {
+          "executable": false,
+          "sha256": "4f3066dffa23c5635859187be9b96c32f2aff29a688186b91ff0c63e47d62b5c"
+        },
+        "report-schema.json": {
+          "executable": false,
+          "sha256": "6575c9de4a62255699ea052ebf9a49ebfb373a32891bcd89af6f55cc84b35519"
+        },
+        "validate-coverage-ledger.cjs": {
+          "executable": true,
+          "sha256": "2eb280bd2e33c002916f86db9b29f9edfedb6454e5db973c766290465b868ac8"
+        },
+        "validate-coverage-ledger.test.cjs": {
+          "executable": false,
+          "sha256": "cfb9df26b03469a4279a70e7664a2a5434dd6f8c2c204e91f9b0aeb9dd71e648"
+        },
+        "validate-findings.cjs": {
+          "executable": true,
+          "sha256": "e85f232e36bfac0f866f244da50376692d6b45c690beadcb00608b0e6c8b5283"
+        },
+        "validate-findings.test.cjs": {
+          "executable": false,
+          "sha256": "b92001117a92c4161d43777a0ba2fa182a8a4d97f2304cc8c0cee5331497b73b"
+        }
+      },
+      "legal": {
+        "licenses/cloudflare--security-audit-skill/LICENSE": {
+          "executable": false,
+          "sha256": "e598e694aa506650c7192d5ea3be0e50aca0d356ea00551c53429f0b01eb6391"
+        }
+      },
+      "license": "MIT",
+      "path": "skills/security-audit",
+      "revision": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+      "url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    "emil-skills": {
+      "files": {
+        "SKILL.md": {
+          "executable": false,
+          "sha256": "cdbfe467e6c9a4940c3a19e795cecf1ba659378d7412e06c245c6ae49da47da6"
+        }
+      },
+      "legal": {
+        "licenses/emilkowalski--skills/LICENSE": {
+          "executable": false,
+          "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b"
+        }
+      },
+      "license": "MIT",
+      "path": "skills/emil-design-eng",
+      "revision": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "url": "https://github.com/emilkowalski/skills"
+    },
+    "find-skills": {
+      "files": {
+        "SKILL.md": {
+          "executable": false,
+          "sha256": "c00eeea0e13e74fe4a9d84ba0a8542205a1b736d65f13134fe1a6647eb14976f"
+        }
+      },
+      "legal": {
+        "licenses/vercel-labs--skills/LICENSE": {
+          "executable": false,
+          "sha256": "661142e53c313d2bb5e1b055f5c0a39001450ff1b5e27b89dc4bc7de9a6352ca"
+        },
+        "licenses/vercel-labs--skills/ThirdPartyNoticeText.txt": {
+          "executable": false,
+          "sha256": "c0aabe616e93810daef03428c70d9e2f454498cc733edfe23a7791cea0941163"
+        }
+      },
+      "license": "MIT",
+      "path": "skills/find-skills",
+      "revision": "71e158fd4abf3aa2f1c9d51d06e83d74a1cfa862",
+      "url": "https://github.com/vercel-labs/skills"
+    },
+    "frontend-design": {
+      "files": {
+        "LICENSE.txt": {
+          "executable": false,
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        "SKILL.md": {
+          "executable": false,
+          "sha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3"
+        }
+      },
+      "legal": {
+        "licenses/anthropics--skills/LICENSE.txt": {
+          "executable": false,
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        "licenses/anthropics--skills/THIRD_PARTY_NOTICES.md": {
+          "executable": false,
+          "sha256": "a8ff7a84dee9dfb42ab448de281784387ceafdf63881b7c070ee2de7f6ed865c"
+        }
+      },
+      "license": "Apache-2.0",
+      "path": "skills/frontend-design",
+      "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "url": "https://github.com/anthropics/skills"
+    },
+    "gsap-core": {
+      "files": {
+        "SKILL.md": {
+          "executable": false,
+          "sha256": "3887b47e050ab5afbe2a9a820f23d39fa02ab785e06a343be44c6f91d84d12b3"
+        }
+      },
+      "legal": {
+        "licenses/greensock--gsap-skills/LICENSE": {
+          "executable": false,
+          "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
+        }
+      },
+      "license": "MIT",
+      "path": "skills/gsap-core",
+      "revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "url": "https://github.com/greensock/gsap-skills"
+    },
+    "gsap-frameworks": {
+      "files": {
+        "SKILL.md": {
+          "executable": false,
+          "sha256": "842d9d3659ec3ddc8abbdc524708f8facf81f468ac25d0577f48c759c4fa31e6"
+        }
+      },
+      "legal": {
+        "licenses/greensock--gsap-skills/LICENSE": {
+          "executable": false,
+          "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
+        }
+      },
+      "license": "MIT",
+      "path": "skills/gsap-frameworks",
+      "revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "url": "https://github.com/greensock/gsap-skills"
+    },
+    "gsap-performance": {
+      "files": {
+        "SKILL.md": {
+          "executable": false,
+          "sha256": "cb5408d6fba707aabcbfe3320317a14c1f8fca6070074e5261047930f50d441e"
+        }
+      },
+      "legal": {
+        "licenses/greensock--gsap-skills/LICENSE": {
+          "executable": false,
+          "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
+        }
+      },
+      "license": "MIT",
+      "path": "skills/gsap-performance",
+      "revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "url": "https://github.com/greensock/gsap-skills"
+    },
+    "gsap-plugins": {
+      "files": {
+        "SKILL.md": {
+          "executable": false,
+          "sha256": "5838b856c74c07fbc9fa99b6dfd1eee34ea554c3e530c30e0d58014b707d70a4"
+        }
+      },
+      "legal": {
+        "licenses/greensock--gsap-skills/LICENSE": {
+          "executable": false,
+          "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
+        }
+      },
+      "license": "MIT",
+      "path": "skills/gsap-plugins",
+      "revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "url": "https://github.com/greensock/gsap-skills"
+    },
+    "gsap-react": {
+      "files": {
+        "SKILL.md": {
+          "executable": false,
+          "sha256": "88e2a5312b45e8cc7b3c496637ff5bc9af2ae9c925b555c8b235b34cbc989d74"
+        }
+      },
+      "legal": {
+        "licenses/greensock--gsap-skills/LICENSE": {
+          "executable": false,
+          "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
+        }
+      },
+      "license": "MIT",
+      "path": "skills/gsap-react",
+      "revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "url": "https://github.com/greensock/gsap-skills"
+    },
+    "gsap-scrolltrigger": {
+      "files": {
+        "SKILL.md": {
+          "executable": false,
+          "sha256": "9351b6666a4749c0740406ea363aaccb99a087ff45cc5e8b99a0f367facf3ef4"
+        }
+      },
+      "legal": {
+        "licenses/greensock--gsap-skills/LICENSE": {
+          "executable": false,
+          "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
+        }
+      },
+      "license": "MIT",
+      "path": "skills/gsap-scrolltrigger",
+      "revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "url": "https://github.com/greensock/gsap-skills"
+    },
+    "gsap-timeline": {
+      "files": {
+        "SKILL.md": {
+          "executable": false,
+          "sha256": "1a8b0f39cc4be3ed3d834b89672e4ae2f151b901dc3450bebf10bbc45379fe02"
+        }
+      },
+      "legal": {
+        "licenses/greensock--gsap-skills/LICENSE": {
+          "executable": false,
+          "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
+        }
+      },
+      "license": "MIT",
+      "path": "skills/gsap-timeline",
+      "revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "url": "https://github.com/greensock/gsap-skills"
+    },
+    "gsap-utils": {
+      "files": {
+        "SKILL.md": {
+          "executable": false,
+          "sha256": "1927bcc4ea95b38203404ad5ea1d060b15c4a886c65ae53e885ff1793aabe0ba"
+        }
+      },
+      "legal": {
+        "licenses/greensock--gsap-skills/LICENSE": {
+          "executable": false,
+          "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
+        }
+      },
+      "license": "MIT",
+      "path": "skills/gsap-utils",
+      "revision": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "url": "https://github.com/greensock/gsap-skills"
+    },
+    "motion-animation": {
+      "files": {
+        "RECIPES.md": {
+          "executable": false,
+          "sha256": "129cddcba35dedacd307ef2de7f2c71e6d23efd9c1756dde44168241207581f9"
+        },
+        "SKILL.md": {
+          "executable": false,
+          "sha256": "4ce49ea635ec175b45552bae070ea07b2d6aa5367047994250c1c095b71c8585"
+        }
+      },
+      "legal": {
+        "licenses/emilkowalski--skills/LICENSE": {
+          "executable": false,
+          "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b"
+        }
+      },
+      "license": "MIT",
+      "path": "skills/animate",
+      "revision": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+      "url": "https://github.com/emilkowalski/skills"
+    },
+    "systematic-debugging": {
+      "files": {
+        "SKILL.md": {
+          "executable": false,
+          "sha256": "51c6435d98c83c42c96ba7c35725a0b2c376cd487fb1a4e6bd0ddbe7e33ef202"
+        },
+        "condition-based-waiting-example.ts": {
+          "executable": false,
+          "sha256": "40ae5ebe497fdf310200e43fe986552546d0a22837c0d39e855db1cfd33eb88e"
+        },
+        "condition-based-waiting.md": {
+          "executable": false,
+          "sha256": "e89fec8400d6cd50f43407cec9fab50976ba4d55d0ec2eb51c0bd68036b54c26"
+        },
+        "defense-in-depth.md": {
+          "executable": false,
+          "sha256": "1e175fb86fc357e58c6aebf5441e481e1b7868b4380c0456b63a17eefbd18ba7"
+        },
+        "find-polluter.sh": {
+          "executable": true,
+          "sha256": "dd7b8f13c4cc2a24b33ff87b18da9248f3e1c80a085c3316224f69ff0fa5c43c"
+        },
+        "root-cause-tracing.md": {
+          "executable": false,
+          "sha256": "75b933b6a8c40bdb2031b10f21654395b56ec6ab6bc7b018c18d3fe57aeb7fb8"
+        }
+      },
+      "legal": {
+        "licenses/obra--superpowers/LICENSE": {
+          "executable": false,
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+        }
+      },
+      "license": "MIT",
+      "path": "skills/systematic-debugging",
+      "revision": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "url": "https://github.com/obra/superpowers"
+    },
+    "verification-before-completion": {
+      "files": {
+        "SKILL.md": {
+          "executable": false,
+          "sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3"
+        }
+      },
+      "legal": {
+        "licenses/obra--superpowers/LICENSE": {
+          "executable": false,
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+        }
+      },
+      "license": "MIT",
+      "path": "skills/verification-before-completion",
+      "revision": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "url": "https://github.com/obra/superpowers"
+    }
+  },
+  "version": 1
+}

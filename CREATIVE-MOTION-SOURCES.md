@@ -24,7 +24,13 @@ The publisher documents the complete installation command:
 npx skills add https://github.com/greensock/gsap-skills
 ```
 
-Complete recursive folder inventory and runtime discovery have not yet been tested. Do not claim Work plugin installation or Codex activation from repository presence.
+**3 December verification:** At [upstream commit `aed9cfd`](https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760/skills),
+each of those eight upstream directories contains exactly one tracked file,
+`SKILL.md`, and all eight local folders match those files byte-for-byte.
+The retained MIT license also matches. This comparison covers the eight
+individual skill directories, not the complete publisher repository, which
+also ships `skills/llms.txt`, plugin manifests and example apps. Nothing
+was installed and neither Work nor Codex runtime discovery was tested.
 
 ## Remotion
 
@@ -40,3 +46,10 @@ No verified first-party Three.js or Blender Agent Skills package was established
 ## Remotion follow-up — 2026-12-02
 
 The official installation documentation also supports `gh skill install remotion-dev/skills`. Redistribution remains unverified; see upstream licensing questions https://github.com/remotion-dev/skills/issues/28 and https://github.com/remotion-dev/skills/issues/31. Prefer direct upstream installation, not republishing files. The current execution container has Node.js and npm, but `git ls-remote https://github.com/remotion-dev/skills.git HEAD` failed with `Could not resolve host: github.com`. No runtime installation succeeded. The current ChatGPT plugin lookup did not return a matching Remotion plugin. No video V2 has been rendered in this follow-up.
+
+## Remotion connectivity check — 2026-12-03
+
+Read-only Git access to the official repository succeeded; HEAD was
+`10b5cd071dbddba63e0cf14f651a0dea529eae53`. This resolves the earlier
+DNS blocker for source inspection only. Redistribution and runtime
+installation are still unverified.
